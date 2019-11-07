@@ -23,3 +23,9 @@ The sensor and actuator components were tested together in a simple Arduino prog
 The code was tested with an Arduino Uno, a microservo, and a volume sensor. A video was taken of the demonstration (see: Repository "Breadboard Demonstration.mp4" for video), see the image below for a snapshot of the video.
 
 ![](https://github.com/mjw25/ECE411_Team10_F19/blob/master/Breadboard%20Preliminary%20Prototype.png)
+
+## Project Schedule
+
+The tentative project schedule with the tasks assigned to teammates.
+
+![](https://github.com/mjw25/ECE411_Team10_F19/blob/master/Project%20View.png)
